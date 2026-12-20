@@ -1,0 +1,57 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMskO/e2lsQs+iDUWR8M3AI",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/HarshitSinha1008/100-Days-of-ML/blob/main/Day%208%20/%20Day%209%20MLDLC\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# Day 8. Application\n",
+        "\n",
+        "1. Transportation\n",
+        "2. Recommendation Systems\n",
+        "3. Manufacturing\n",
+        "\n",
+        "# Day 9: ML Development Life Cycle\n",
+        "\n",
+        "1. **Frame the problem:** define input, output, task type, success metric\n",
+        "2. **Gather data:** databases, APIs, scraping, public datasets\n",
+        "3. **Preprocess:** missing values, duplicates, outliers, formats\n",
+        "4. **EDA:** plots and stats to understand patterns and issues\n",
+        "5. **Feature engineering and selection:** build useful features, drop\n",
+        "   irrelevant ones\n",
+        "6. **Train, evaluate, select:** try several models, compare on unseen\n",
+        "   data with the right metric\n",
+        "7. **Deploy:** serve the model (API or app)\n",
+        "8. **Test:** verify real-world behavior\n",
+        "9. **Optimize:** monitor, retrain, improve (the cycle repeats)"
+      ],
+      "metadata": {
+        "id": "D27nNrwty_bc"
+      }
+    }
+  ]
+}
